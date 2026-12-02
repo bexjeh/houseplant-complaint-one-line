@@ -12,6 +12,7 @@ LINE = "Day seven: I have begun eating my own lower leaves. They taste of dust, 
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", ".")
+    os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
     assert 1 <= len(LINE) <= 140, "entry must be 1-140 characters"
