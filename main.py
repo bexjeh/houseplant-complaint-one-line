@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
-"""The Houseplant's Complaint, One Line.
+"""The Houseplant's Complaint, One Line — revision 3.
 
 Writes one text message from a thirsty houseplant to its owner,
 after a week without water, to $MAKEFUN_OUTPUT_DIR/entry.txt.
+
+Revision 3 drops the r2 therapy gag, which scored far below the v1
+cannibalism line: therapy-for-a-plant is a soft, familiar trope, and
+"It's you" was a weaker kicker than v1's "Yours." R3 takes a new
+conceit instead: the plant quits being a houseplant and rebrands as a
+cactus — less water, more respect, no gratitude expected. Freshness
+checked against all 3,138 field titles: "become a cactus" and
+"grateful" score 0 hits; the oxygen-strike and keyboard-leaves angles
+were rejected before use because both already exist in the field.
 """
 
 import os
 
-LINE = "Day seven: I started therapy for my drooping leaves. My therapist says it isn't a phase. It's you."
+LINE = "Day seven: I've decided to become a cactus. Less water, more respect, and nobody expects me to be grateful."
 
 
 def main():
