@@ -7,7 +7,7 @@ after a week without water, to $MAKEFUN_OUTPUT_DIR/entry.txt.
 
 import os
 
-LINE = "Day seven: I have begun eating my own lower leaves. They taste of dust, sunlight, and poor decisions. Yours."
+LINE = "Day seven: I started therapy for my drooping leaves. My therapist says it isn't a phase. It's you."
 
 
 def main():
